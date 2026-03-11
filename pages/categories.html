@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Categories - Complaint System</title>
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="images/SJCLOGO.png" alt="College Logo">
+        <div>
+            <h1>St.Joseph's College of Arts and Science (Autonomous), Cuddalore</h1>
+            <p>Student Complaint Management System</p>
+        </div>
+    </div>
+
+    <nav class="header-nav">
+        <a href="admin_page.html">Dashboard</a>
+        <a href="complaints.html">Complaints</a>
+        <a href="categories.html" class="active">Categories</a>
+        <a href="#" class="logout">Logout</a>
+    </nav>
+</header>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container">
+    <h2>Manage Categories</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Category Name</th>
+                <th>Complaints To Be Transferred</th>
+                <th>Total Complaints</th>
+                <th>Transfer</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Library</td>
+                <td><span class="badge pending">3</span></td>
+                <td><span class="badge total">12</span></td>
+                <td>
+                    <button class="transfer-btn" onclick="transferCategory('Library')">
+                        Transfer
+                    </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hostel</td>
+                <td><span class="badge pending">5</span></td>
+                <td><span class="badge total">20</span></td>
+                <td>
+                    <button class="transfer-btn" onclick="transferCategory('Hostel')">
+                        Transfer
+                    </button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Transport</td>
+                <td><span class="badge pending">1</span></td>
+                <td><span class="badge total">5</span></td>
+                <td>
+                    <button class="transfer-btn" onclick="transferCategory('Transport')">
+                        Transfer
+                    </button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script>
+function transferCategory(category) {
+    if(confirm("Are you sure you want to transfer complaints for " + category + "?")) {
+        alert("Complaints transferred successfully for " + category);
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Complaint Management</title>
+    <link rel="stylesheet" href="complaints.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="header-left">
+        <img src="images/SJCLOGO.png" alt="College Logo">
+        <div>
+            <h1>St.Joseph's College of Arts and Science (Autonomous), Cuddalore</h1>
+            <p>Student Complaint Management System</p>
+        </div>
+    </div>
+
+    <nav class="header-nav">
+        <a href="admin_page.html">Dashboard</a>
+        <a href="complaints.html" class="active">Complaints</a>
+        <a href="categories.html">Categories</a>
+        <a href="" class="logout">Logout</a>
+    </nav>
+</header>
+
+<!-- ========== MAIN CONTAINER ========== -->
+<div class="container">
+
+    <!-- ===== LEFT SIDEBAR ===== -->
+    <aside class="sidebar">
+
+        <div class="menu-section">
+            <h3>All Complaints</h3>
+            <ul>
+                <li>Pending <span class="badge blue">3</span></li>
+                <li>Resolved <span class="badge green">8</span></li>
+                <li>Closed</li>
+            </ul>
+        </div>
+
+        <div class="menu-section">
+            <h3>Categories</h3>
+            <ul>
+                <li>Library <span class="badge blue">2</span></li>
+                <li>Hostel <span class="badge green">5</span></li>
+                <li>Infrastructure <span class="badge teal">3</span></li>
+                <li>Transport <span class="badge gray">1</span></li>
+            </ul>
+        </div>
+        
+
+    </aside>
+
+
+    <!-- ===== MIDDLE CONTENT ===== -->
+    <main class="content">
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search complaints...">
+        </div>
+
+        <!-- Complaint Card -->
+        <div class="complaint-card">
+            <div>
+                <h4>Arun V.</h4>
+                <p>Library | Lack of books for research</p>
+                <small>9:00 AM, Feb 15, 2026</small>
+            </div>
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+        <div class="complaint-card">
+            <div>
+                <h4>Rahul R.</h4>
+                <p>Infrastructure | Wi-Fi issues</p>
+                <small>Feb 15, 2026</small>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+
+    </main>
+
+
+    <!-- ===== RIGHT PANEL ===== -->
+    <aside class="details">
+
+        <h3>Arun V.</h3>
+        <p><strong>Category:</strong> Library</p>
+        <p>Lack of reference books for research in the library.</p>
+
+        <label>Status</label>
+        <select>
+            <option>Pending</option>
+            <option>Resolved</option>
+            <option>Closed</option>
+        </select>
+
+        <textarea placeholder="Reply..."></textarea>
+        <button class="send-btn">Send</button>
+
+    </aside>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF_8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup/Login Form</title>
+    <link rel="stylesheet" href="stu_style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-box login">
+            <form action="stu_login.php" method="POST">
+                <h1>Student Login</h1>
+                <div class="input-box">
+                    <input type="text" name="stuid" placeholder="Student Register ID" required>
+                    <i class="fa-solid fa-id-card"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="password" placeholder="Password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <button type="submit" name="LOGIN" class="btn">Login</button>
+            </form>
+        </div>
+
+        <div class="form-box signup">
+            <form action="stu_signup.php" method="POST">
+                <h1>Sign Up</h1>
+                <div class="input-box">
+                    <input type="text" name="stuid" placeholder="Student Register ID" required>
+                    <i class="fa-solid fa-id-card"></i>
+                </div>
+                <div class="input-box">
+                    <input type="text" name="name" placeholder="Username" required>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="password" placeholder="Password" required>
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="input-box">
+                    <input type="email" name="email" placeholder="Email" required>
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <button type="submit" name="SIGNUP" class="btn">Sign Up</button>
+            </form>
+        </div>
+        <!--toggle box-->
+        <div class="toggle-box">
+            <!--toggle box left-->
+            <div class="toggle-panel toggle-left">
+                <h1>Hello, Welcome!</h1>
+                <p>Don't have an account?</p>
+                <button type="button" class="btn signup-btn">Sign Up</button>
+
+
+            </div>
+            <!--toggle box right-->
+            <div class="toggle-panel toggle-right">
+                <h1>Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button type="button" class="btn login-btn">Login</button>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+
+<script src="stu_script.js"></script>
+
+</html>

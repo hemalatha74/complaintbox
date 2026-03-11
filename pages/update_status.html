@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Complaint Status</title>
+    <link rel="stylesheet" href="update_status.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="images/SJCLOGO.png" alt="College Logo">
+        <div>
+            <h1>St.Joseph's College of Arts and Science (Autonomous), Cuddalore</h1>
+            <p>Student Complaint Management System</p>
+        </div>
+    </div>
+
+    <nav class="header-nav">
+        <a href="dep_page.html">Dashboard</a>
+        <a href="complaints_receive.html">Complaints Received</a>
+        <a href="update_status.html" class="active">Update Status</a>
+        <a href="" class="logout">Logout</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>Categories</h3>
+        <p>Library</p>
+        <p>Hostel</p>
+        <p>Infrastructure</p>
+        <p>Transport</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <h2>Update Complaint Status</h2>
+
+        <div class="update-card">
+
+            <p class="category">Category: Library</p>
+
+            <h3>Lack of Books for Research</h3>
+
+            <p class="description">
+                Not enough reference books available in the library.
+            </p>
+
+            <p class="date">Submitted on: Feb 15, 2026</p>
+
+            <!-- Status Dropdown -->
+            <label>Status</label>
+            <select>
+                <option>Pending</option>
+                <option>In Progress</option>
+                <option>Resolved</option>
+                <option>Closed</option>
+            </select>
+
+            <!-- Reply Box -->
+            <label>Reply / Action Taken</label>
+            <textarea placeholder="Write update details here..."></textarea>
+
+            <button class="update-btn">Update Status</button>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

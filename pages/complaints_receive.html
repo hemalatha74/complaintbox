@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Categories - Complaint System</title>
+    <link rel="stylesheet" href="complaints_receive.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="images/SJCLOGO.png" alt="College Logo">
+        <div>
+            <h1>St.Joseph's College of Arts and Science (Autonomous), Cuddalore</h1>
+            <p>Student Complaint Management System</p>
+        </div>
+    </div>
+
+    <nav class="header-nav">
+        <a href="dep_page.html">Dashboard</a>
+        <a href="complaints_receive.html" class="active">Complaints Received</a>
+        <a href="update_status.html">Update Status</a>
+        <a href="" class="logout">Logout</a>
+    </nav>
+</header>
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>All Complaints</h3>
+        <p>Pending <span class="badge blue">3</span></p>
+        <p>Resolved <span class="badge green">8</span></p>
+        <p>Closed <span class="badge gray">1</span></p>
+
+        <h3 class="category-title">Categories</h3>
+
+<p>Library <span class="badge blue">2</span></p>
+<p>Hostel <span class="badge green">5</span></p>
+<p>Infrastructure <span class="badge blue">3</span></p>
+<p>Transport <span class="badge gray">1</span></p>
+
+       
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <!-- Search Bar -->
+        <input type="text" placeholder="Search complaints..." class="search-box">
+
+        <!-- Complaint Card -->
+        <div class="card">
+            <div class="card-left">
+                <p class="category">Library</p>
+                <h3>Lack of Books for Research</h3>
+                <p class="description">Not enough reference books available in the library.</p>
+                <p class="date">Feb 15, 2026</p>
+            </div>
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="card">
+            <div class="card-left">
+                <p class="category">Infrastructure</p>
+                <h3>Wi-Fi Issues</h3>
+                <p class="description">Wi-Fi connection is slow in computer lab.</p>
+                <p class="date">Feb 14, 2026</p>
+            </div>
+            <span class="status resolved">Resolved</span>
+        </div>
+
+        <div class="card">
+            <div class="card-left">
+                <p class="category">Hostel</p>
+                <h3>Water Supply Problem</h3>
+                <p class="description">No water supply in Block A hostel rooms.</p>
+                <p class="date">Feb 13, 2026</p>
+            </div>
+            <span class="status progress">In Progress</span>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

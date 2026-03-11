@@ -1,0 +1,124 @@
+/* ===== YOUR HEADER CSS (KEEP SAME) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.main-header {
+    background: linear-gradient(to right, #2c2f6c, #7a2b4c);
+    color: #ffffff;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-left img {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+}
+
+.header-left h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color:#ffffff;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+.header-nav a.active,
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+.logout {
+    border: 1px solid white;
+    padding: 6px 14px;
+    border-radius: 4px;
+}
+
+.logout:hover {
+    background: white;
+    color: #7a2b4c;
+}
+
+/* ===== REPORTS SECTION ===== */
+.reports-section {
+    padding: 40px;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+.reports-section h2 {
+    margin-bottom: 30px;
+    color: #2c2f6c;
+}
+
+/* Cards */
+.report-cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #7a2b4c;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c2f6c;
+}
+
+/* Table */
+.recent-report table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.recent-report th,
+.recent-report td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.recent-report th {
+    background: #2c2f6c;
+    color: white;
+}
+
+.recent-report tr:hover {
+    background: #f1f1f1;
+}
